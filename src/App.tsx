@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
+import { NewYearWishes2027 } from './components/common/NewYearWishes2027';
 import { Hero } from './components/sections/Hero';
 import { AboutSection } from './components/sections/AboutSection';
 import { ServicesSection } from './components/sections/ServicesSection';
@@ -92,6 +93,7 @@ export function App() {
 
   return (
     <div className="min-h-screen bg-[#030712] text-slate-100 flex flex-col relative selection:bg-blue-600 selection:text-white">
+      <NewYearWishes2027 />
       {/* Global Navigation */}
       <Navbar onOpenContact={scrollToContact} />
 

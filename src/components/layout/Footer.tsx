@@ -9,7 +9,7 @@ interface FooterProps {
 }
 
 export const Footer: React.FC<FooterProps> = ({ onOpenContact }) => {
-  const currentYear = new Date().getFullYear();
+  const currentYear = Math.max(2027, new Date().getFullYear());
 
   return (
     <footer className="bg-[#02050c] text-slate-400 pt-12 pb-10 border-t border-slate-800">
